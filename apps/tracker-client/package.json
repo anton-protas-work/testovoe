@@ -1,0 +1,16 @@
+{
+  "private": true,
+  "name": "tracker-client",
+  "version": "1.0.0",
+  "description": "Browser analytics tracker - bundled client library",
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/index.ts --bundle --platform=browser --format=iife --minify --outfile=dist/tracker.js",
+    "dev": "esbuild src/index.ts --bundle --platform=browser --format=iife --outfile=dist/tracker.js --watch"
+  },
+  "devDependencies": {
+    "@tracker/shared": "workspace:*",
+    "esbuild": "^0.24.0",
+    "typescript": "^5.6.0"
+  }
+}

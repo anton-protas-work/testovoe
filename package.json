@@ -1,0 +1,14 @@
+{
+  "private": true,
+  "name": "tracker-monorepo",
+  "description": "Analytics tracker monorepo with client, server, and demo site",
+  "scripts": {
+    "dev": "concurrently -n site,client,server \"pnpm -C apps/site dev\" \"pnpm -C apps/tracker-client dev\" \"pnpm -C apps/tracker-server dev\"",
+    "build": "pnpm -C apps/tracker-client build && pnpm -C apps/tracker-server build",
+    "build:client": "pnpm -C apps/tracker-client build",
+    "build:server": "pnpm -C apps/tracker-server build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  }
+}
